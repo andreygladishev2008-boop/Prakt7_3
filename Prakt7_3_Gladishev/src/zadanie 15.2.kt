@@ -1,6 +1,7 @@
 import kotlin.math.abs
 fun main()
 {
+    try {
     println("Введите коэффиценты первой прямой")
     print("Введите коэффцент k: ")
     val k = readln().toDouble()
@@ -33,5 +34,9 @@ fun main()
                 }
             }
         }
+    }
+    }
+    catch (e: NumberFormatException) {
+        println("Неправильный формат ввода")
     }
 }
